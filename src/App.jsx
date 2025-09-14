@@ -464,7 +464,7 @@ function App() {
 
       {/* Footer */}
       <Footer className="text-center bg-blue-700 text-white py-4 shadow-inner">
-        © 2025 Kishore  Kumar K. All rights reserved.
+        © 2025 Kishore Kumar K. All rights reserved.
       </Footer>
     </Layout>
   );
